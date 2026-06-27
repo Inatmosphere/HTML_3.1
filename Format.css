@@ -1,0 +1,19 @@
+body {
+  font-family: system-ui;
+  background: #2a5708; /* changed the background to Dark green */
+  color: white; /* Text set to white as dark text would be hard to see on a dark background */
+  text-align: center;
+}
+.Side-title {      /* styling for the title was done here */
+  position: absolute;
+  left: 16px;
+  bottom: 290px;
+  font-size: 100px;
+  font-weight: 100;
+}
+.page-inner {   
+  display: flex;
+  flex-direction: row;  /* used flex to set text sections horizontally to one another */
+  gap: 50px;
+  align-items: flex-start;
+}
